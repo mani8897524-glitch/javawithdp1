@@ -1,0 +1,202 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "UnboundedKnapsack",
+            "request": "launch",
+            "mainClass": "UnboundedKnapsack",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "Fibonacci",
+            "request": "launch",
+            "mainClass": "Fibonacci",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "MaxValueWithoutAdj",
+            "request": "launch",
+            "mainClass": "MaxValueWithoutAdj",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "SpaceEfficient",
+            "request": "launch",
+            "mainClass": "SpaceEfficient",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "ShortestCommonSuperSequence",
+            "request": "launch",
+            "mainClass": "day4.ShortestCommonSuperSequence",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "MinDistance",
+            "request": "launch",
+            "mainClass": "day4.MinDistance",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "LongestCommonSubSequence",
+            "request": "launch",
+            "mainClass": "day4.LongestCommonSubSequence",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "LongestPalindromeSubSequence",
+            "request": "launch",
+            "mainClass": "day4.LongestPalindromeSubSequence",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "HouseRobber2",
+            "request": "launch",
+            "mainClass": "HouseRobber2",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "MinFallingPathSum",
+            "request": "launch",
+            "mainClass": "MinFallingPathSum",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "LengthOfLIS",
+            "request": "launch",
+            "mainClass": "day5.LengthOfLIS",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "MinPathSum",
+            "request": "launch",
+            "mainClass": "day5.MinPathSum",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "ClimbingStairs",
+            "request": "launch",
+            "mainClass": "ClimbingStairs",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "KnapsackUnbounded",
+            "request": "launch",
+            "mainClass": "KnapsackUnbounded",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "EqualPartition",
+            "request": "launch",
+            "mainClass": "EqualPartition",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "CountSubset",
+            "request": "launch",
+            "mainClass": "CountSubset",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "HouseRobber",
+            "request": "launch",
+            "mainClass": "HouseRobber",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "FrogJump",
+            "request": "launch",
+            "mainClass": "FrogJump",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "Recursion",
+            "request": "launch",
+            "mainClass": "Recursion",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "DpTabulation",
+            "request": "launch",
+            "mainClass": "DpTabulation",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "UniquePaths",
+            "request": "launch",
+            "mainClass": "day5.UniquePaths",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "UniquePaths1",
+            "request": "launch",
+            "mainClass": "UniquePaths1",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "SubsetSum",
+            "request": "launch",
+            "mainClass": "SubsetSum",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "Knapsack01",
+            "request": "launch",
+            "mainClass": "Knapsack01",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "UniquePaths",
+            "request": "launch",
+            "mainClass": "UniquePaths",
+            "projectName": "CRT 3_e803c9bf"
+        },
+        {
+            "type": "java",
+            "name": "Launch External Terminal",
+            "request": "launch",
+            "console": "externalTerminal",
+            "mainClass": ""
+        },
+        {
+            "type": "java",
+            "name": "Launch Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
